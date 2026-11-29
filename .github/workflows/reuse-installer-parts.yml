@@ -1,0 +1,74 @@
+name: Copy verified installer parts
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Published release tag
+        required: true
+      destination:
+        description: Draft release tag
+        required: true
+      checksums:
+        description: JSON array of installer part SHA256 checksums
+        required: true
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Copy matching parts between releases
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SOURCE_TAG: ${{ inputs.source }}
+          DEST_TAG: ${{ inputs.destination }}
+          CHECKSUMS: ${{ inputs.checksums }}
+        run: |
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import subprocess
+          import tempfile
+          import urllib.request
+
+          def gh(*args):
+              return subprocess.check_output(['gh', *args, '--repo', os.environ['REPO']], text=True)
+
+          source = os.environ['SOURCE_TAG']
+          dest = os.environ['DEST_TAG']
+          assert source != dest
+          assert all(re.fullmatch(r'(v|intel-)\d+\.\d+\.\d+', v) for v in (source, dest))
+          sums = json.loads(os.environ['CHECKSUMS'])
+          assert isinstance(sums, list) and 0 < len(sums) <= 128
+          assert all(isinstance(s, str) and re.fullmatch('[0-9a-f]{64}', s) for s in sums)
+          old = json.loads(gh('release', 'view', source, '--json', 'isDraft,assets'))
+          new = json.loads(gh('release', 'view', dest, '--json', 'isDraft,assets'))
+          assert not old['isDraft'] and new['isDraft']
+          originals = {a['name']: a for a in old['assets']}
+          copies = {a['name']: a for a in new['assets']}
+          for digest in dict.fromkeys(sums):
+              name = digest + '.part'
+              original = originals[name]
+              assert original['digest'] == 'sha256:' + digest
+              if name in copies:
+                  assert copies[name]['digest'] == original['digest']
+                  continue
+              with tempfile.TemporaryDirectory() as tmp:
+                  path = Path(tmp) / name
+                  url = f"https://github.com/{os.environ['REPO']}/releases/download/{source}/{name}"
+                  with urllib.request.urlopen(url, timeout=90) as data, path.open('wb') as output:
+                      while chunk := data.read(4 * 1024**2):
+                          output.write(chunk)
+                  assert path.stat().st_size == original['size']
+                  with path.open('rb') as check:
+                      assert hashlib.file_digest(check, 'sha256').hexdigest() == digest
+                  gh('release', 'upload', dest, str(path))
+          final = json.loads(gh('release', 'view', dest, '--json', 'assets'))
+          uploaded = {a['name']: a['digest'] for a in final['assets']}
+          assert all(uploaded[h + '.part'] == 'sha256:' + h for h in sums)
+          print(f'Verified {len(set(sums))} installer parts in {dest}.')
