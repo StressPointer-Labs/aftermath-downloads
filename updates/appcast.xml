@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Aftermath</title>
         <item>
-            <title>1.0.9</title>
-            <pubDate>Sat, 28 Nov 2026 16:31:32 -0800</pubDate>
-            <sparkle:version>1.0.9</sparkle:version>
-            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+            <title>1.0.10</title>
+            <pubDate>Sun, 29 Nov 2026 08:42:09 -0800</pubDate>
+            <sparkle:version>1.0.10</sparkle:version>
+            <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-1.0.9/Aftermath-1.0.9.zip" length="341323174" type="application/octet-stream" sparkle:edSignature="KZHWQ+MknrJ1DUTZAS68WlXv7x1ziEZOiq/ieWrc70LYSdWSezLmvSypotWjkJnIsyGwak8MotER2+07nbZpCw=="></enclosure>
+            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-1.0.10/Aftermath-1.0.10.zip" length="341324306" type="application/octet-stream" sparkle:edSignature="b5F+M54w6xPZg7WLzzt8yRtVGIzMRfYTdIlPGcNxWH8GolQdwaLbYpF2ymKzbowmwIJwN1rrVgtprN4MrmWJDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xQ2IRXjeK8QM4L/WQ0lWK7mys8ruzma9kjgFzxBGoD4VvuYluAb3x7RV20oLhcZjUz8QrKqO8JxX+nf0eVcoAg==
-length: 1073
+edSignature: pguwTWC1PAwXoKjfg9WcVA8DVDkygN3vUp++rtDQW2ZvVcx31MeEg+40GOn90GTsFaPFMLFc7patLQcX81T8BQ==
+length: 1078
 -->
