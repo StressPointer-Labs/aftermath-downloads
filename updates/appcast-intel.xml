@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Aftermath</title>
         <item>
-            <title>1.0.8</title>
-            <pubDate>Sat, 28 Nov 2026 13:06:45 -0800</pubDate>
-            <sparkle:version>1.0.8</sparkle:version>
-            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <title>1.0.9</title>
+            <pubDate>Sat, 28 Nov 2026 16:53:45 -0800</pubDate>
+            <sparkle:version>1.0.9</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-intel-1.0.8/Aftermath-1.0.8.zip" length="301331867" type="application/octet-stream" sparkle:edSignature="hUFQK8WC+DFkMEPBwsdL3kz6WY9ERotSqobV+Vfvd1HAqQzT3+PujygnXzpCsXj4t792TaRGyv9fi624w98DAg=="></enclosure>
+            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-intel-1.0.9/Aftermath-1.0.9.zip" length="301338155" type="application/octet-stream" sparkle:edSignature="L0igM9YN5+Im9w0LRhA+1vuC9pnLUJfhfScoH6yoz8fzpf8PvyCVVn9bPbNMbT66m+EoESlhRVje+wMTnY9oDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M7eqOvPR5Y5xY/r0jyZnNUtU/JfT4iLKEEmv4GYEgmFqXaFFeDjWH181Z/xmbmJh4s9jzKkKasMySR4gYOjODg==
+edSignature: OTUSCiauZOpoc/ZO//hAdB8yNIjz58dxabcXNjHQkUkBTKljvkDvFJmj7yYvpZWKLCldn05GXyinXkBiPVoUDg==
 length: 1079
 -->
