@@ -4,15 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Aftermath</title>
         <item>
-            <title>1.0.14</title>
-            <pubDate>Mon, 30 Nov 2026 17:57:00 -0800</pubDate>
-            <sparkle:version>1.0.14</sparkle:version>
-            <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+            <title>1.0.15</title>
+            <pubDate>Mon, 30 Nov 2026 18:45:54 -0800</pubDate>
+            <sparkle:version>1.0.15</sparkle:version>
+            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-1.0.14/Aftermath-1.0.14.zip" length="1298755646" type="application/octet-stream" sparkle:edSignature="C2Hgcu2uk6CUHANe/y3cEuE+kwZ2JTxBF77Vmyu0AlcUtbHPpLnBH9yzMzsmVqSX81E57095l2LomK3HCWPNAg=="></enclosure>
+            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-1.0.15/Aftermath-1.0.15.zip" length="341348812" type="application/octet-stream" sparkle:edSignature="zmY85JHEHIuqfoS54zEYLQ4s8nzzh2Qmn91xJTtxBBBLYUH+dxTQZ8AF4D2nKkO05kehS2vHcU76Bp2c0IaABA=="></enclosure>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-1.0.15/Aftermath1.0.15-1.0.14.delta" sparkle:deltaFrom="1.0.14" length="284238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="468528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x+nF1ii8GoCxhKFfFOcUM7lHkC63BgqpxdyO9jKqMGEYELRW+p9tz3gMw1cPjUXSOGgLPCs1MQ0LNGdOhJrTCQ=="></enclosure>
+            </sparkle:deltas>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jhAApbHAL7jGOLfLVO5nMYAn8JGtIl+OpKDRg0zJltjooZsZBMvoNBKKSGCpif2vIG4B/i3UPHZ6pCBJtIGjBw==
-length: 1079
+edSignature: 1NYJjaP4YaVn5AYnnA3OS5pxMZlfsAv5YRGtXzrHgmqJFHeMb2oDlXwa98XSEjTqrRKEDCRQG5c2sHIBNlepDA==
+length: 1588
 -->
