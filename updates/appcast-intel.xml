@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Aftermath</title>
         <item>
-            <title>1.0.16</title>
-            <pubDate>Fri, 04 Dec 2026 16:12:04 -0800</pubDate>
-            <sparkle:version>1.0.16</sparkle:version>
-            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <title>1.0.17</title>
+            <pubDate>Sat, 05 Dec 2026 15:15:27 -0800</pubDate>
+            <sparkle:version>1.0.17</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-intel-1.0.16/Aftermath-1.0.16.zip" length="301367244" type="application/octet-stream" sparkle:edSignature="/TBvvXfbBHGtZzyLIGEL+5+LcJsTDomUlsjG+i2V4WjNc4JY/lxHH+46MJ2QjpNsPwZCNmEzSohrE35y8OIfCA=="></enclosure>
+            <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-intel-1.0.17/Aftermath-1.0.17.zip" length="301369166" type="application/octet-stream" sparkle:edSignature="5dGYb8bWtwKQgCGKfaDJoS2fhYLzAiJqYngYRKXy8CoyB8Vfa3qC/rg23eroyZdEHneWm6DsE6EGbQpw7FGCBA=="></enclosure>
             <sparkle:deltas>
-                <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-intel-1.0.16/Aftermath1.0.16-1.0.15.delta" sparkle:deltaFrom="1.0.15" length="1193430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="479392" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iUyRguULqqS7H8E6Cj83e4XOPNmhJdr7HKt8LNy3Dl1f6qWct6FUvG777j6P5ylLo0lbWDJs0gWCeHyYQCxoCg=="></enclosure>
+                <enclosure url="https://github.com/StressPointer-Labs/aftermath-downloads/releases/download/app-intel-1.0.17/Aftermath1.0.17-1.0.16.delta" sparkle:deltaFrom="1.0.16" length="439850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="479392" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iegiIdIBzk4/NtWTWSwN21P626x3UFnIY0VSSJbgVafCJr+v8N66ZKIsZ13DCJlZA27esNYoYfKtPUwNTW3FDQ=="></enclosure>
             </sparkle:deltas>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bpY0rV32lwIvwDFEejq9eJ0GWxLPBmS2A88YeijmSbrpzj6uzqFmGRNu74Lc9QsueT5bkGOO3G9//1I/nx2GCQ==
-length: 1601
+edSignature: 2GyYmDS0s49h38KhxD8JkMBJoMRPvvGdjB+HfoIFbCMvnYokPEFDTGjAq6lE+SpcExP0PpIBwriPBIkB/sVEDQ==
+length: 1600
 -->
